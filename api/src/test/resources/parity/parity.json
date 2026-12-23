@@ -1,0 +1,102 @@
+[
+ {
+  "file": "cat_00.jpg",
+  "label": "Cat",
+  "p_dog": 0.478173
+ },
+ {
+  "file": "cat_01.jpg",
+  "label": "Cat",
+  "p_dog": 0.416682
+ },
+ {
+  "file": "cat_02.jpg",
+  "label": "Cat",
+  "p_dog": 0.723154
+ },
+ {
+  "file": "cat_03.jpg",
+  "label": "Cat",
+  "p_dog": 0.920848
+ },
+ {
+  "file": "cat_04.jpg",
+  "label": "Cat",
+  "p_dog": 0.723136
+ },
+ {
+  "file": "cat_05.jpg",
+  "label": "Cat",
+  "p_dog": 0.888005
+ },
+ {
+  "file": "cat_06.jpg",
+  "label": "Cat",
+  "p_dog": 0.651938
+ },
+ {
+  "file": "cat_07.jpg",
+  "label": "Cat",
+  "p_dog": 0.916309
+ },
+ {
+  "file": "cat_08.jpg",
+  "label": "Cat",
+  "p_dog": 0.576337
+ },
+ {
+  "file": "cat_09.jpg",
+  "label": "Cat",
+  "p_dog": 0.709288
+ },
+ {
+  "file": "dog_10.jpg",
+  "label": "Dog",
+  "p_dog": 0.879093
+ },
+ {
+  "file": "dog_11.jpg",
+  "label": "Dog",
+  "p_dog": 0.848974
+ },
+ {
+  "file": "dog_12.jpg",
+  "label": "Dog",
+  "p_dog": 0.715877
+ },
+ {
+  "file": "dog_13.jpg",
+  "label": "Dog",
+  "p_dog": 0.880862
+ },
+ {
+  "file": "dog_14.jpg",
+  "label": "Dog",
+  "p_dog": 0.670483
+ },
+ {
+  "file": "dog_15.jpg",
+  "label": "Dog",
+  "p_dog": 0.904147
+ },
+ {
+  "file": "dog_16.jpg",
+  "label": "Dog",
+  "p_dog": 0.829494
+ },
+ {
+  "file": "dog_17.jpg",
+  "label": "Dog",
+  "p_dog": 0.993275
+ },
+ {
+  "file": "dog_18.jpg",
+  "label": "Dog",
+  "p_dog": 0.840718
+ },
+ {
+  "file": "dog_19.jpg",
+  "label": "Dog",
+  "p_dog": 0.935299
+ }
+]

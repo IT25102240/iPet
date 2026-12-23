@@ -1,0 +1,9 @@
+{
+ "version": "cnn-v2",
+ "threshold": 0.5,
+ "accuracy": 0.755,
+ "roc_auc": 0.8271,
+ "cat_recall": 0.36,
+ "macro_f1": 0.66,
+ "input": "128x128 RGB 0-255, nearest resize"
+}
