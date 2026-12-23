@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+MAVEN_VERSION=3.9.9
+MAVEN_HOME="${HOME}/.m2/wrapper/dists/apache-maven-${MAVEN_VERSION}"
+if [ ! -x "${MAVEN_HOME}/bin/mvn" ]; then
+  ROOT="${HOME}/.m2/wrapper/dists"
+  ZIP="${ROOT}/apache-maven-${MAVEN_VERSION}-bin.zip"
+  mkdir -p "${ROOT}"
+  curl -fsSL "https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/${MAVEN_VERSION}/apache-maven-${MAVEN_VERSION}-bin.zip" -o "${ZIP}"
+  unzip -q -o "${ZIP}" -d "${ROOT}"
+  rm -f "${ZIP}"
+fi
+exec "${MAVEN_HOME}/bin/mvn" "$@"
